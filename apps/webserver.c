@@ -4,6 +4,7 @@
 #include <stdlib.h>
 #include <time.h>
 #include <cnaiapi.h>
+#include <string.h>
 
 #if defined(LINUX) || defined(SOLARIS)
 #include <sys/time.h>

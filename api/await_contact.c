@@ -1,5 +1,13 @@
 /* await_contact.c */
 
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+#include <string.h>
+#include <sys/types.h>
+#include <sys/socket.h>
+#include <netinet/in.h>
+#include <arpa/inet.h>
 #include <cnaiapi.h>
 
 /*-----------------------------------------------------------------------
@@ -11,8 +19,9 @@
 connection
 await_contact(appnum a)
 {
-	struct sockaddr_in	sockaddr, csockaddr;
-	int			sock, newsock, i, csockaddrlen;
+	struct sockaddr_in sockaddr, csockaddr;
+	int sock, newsock, i;
+	socklen_t csockaddrlen;
 	static int		p2sinit = 0;
 	static struct port2sock	p2s[P2S_SIZE];
 
@@ -53,12 +62,21 @@ await_contact(appnum a)
 #if defined(LINUX) || defined(SOLARIS)
 			pthread_mutex_unlock(&await_contact_mutex);
 #elif defined(WIN32)
+			#include <stdio.h>
+			#include <stdlib.h>
+			#include <unistd.h>
+			#include <string.h>
+			#include <sys/types.h>
+			#include <sys/socket.h>
+			#include <netinet/in.h>
+			#include <arpa/inet.h>
+			#include <cnaiapi.h>
 			ReleaseMutex(await_contact_mutex);
 #endif
 			return -1;
 		}
 
-		sock = socket(PF_INET, SOCK_STREAM, 0);
+	sock = socket(AF_INET, SOCK_STREAM, 0);
 		if (sock < 0) {
 #if defined(LINUX) || defined(SOLARIS)
 			pthread_mutex_unlock(&await_contact_mutex);
@@ -96,6 +114,7 @@ await_contact(appnum a)
 	ReleaseMutex(await_contact_mutex);
 #endif
 
+	#include <string.h>
 	csockaddrlen = sizeof(struct sockaddr_in);
 	newsock = accept(sock, (struct sockaddr *) &csockaddr, &csockaddrlen);
 	return newsock;

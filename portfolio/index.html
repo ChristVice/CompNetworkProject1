@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+
+    <title>Alex Morgan — Software Engineer</title>
+    <meta
+      name="description"
+      content="Software engineer portfolio: building reliable systems, delightful UX, and scalable APIs."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-elevate>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">AM</span>
+          <span class="brand-text">Alex Morgan</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span class="sr-only">Open menu</span>
+            <span aria-hidden="true" class="nav-toggle-bars"></span>
+          </button>
+
+          <div id="nav-menu" class="nav-menu">
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#skills">Skills</a>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#experience">Experience</a>
+            <a class="nav-link" href="#contact">Contact</a>
+
+            <button class="theme-toggle" type="button">
+              <span class="theme-toggle-icon" aria-hidden="true"></span>
+              <span class="theme-toggle-text">Theme</span>
+            </button>
+
+            <a class="btn btn-small" href="#contact">Hire me</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">Software Engineer</p>
+            <h1>
+              I build reliable systems and delightful interfaces—
+              <span class="grad">from idea to production</span>.
+            </h1>
+            <p class="lead">
+              I’m Alex, a product-minded engineer focused on performance, security, and clean
+              architecture. I ship end-to-end features across web, APIs, and infrastructure.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn" href="#projects">View projects</a>
+              <a class="btn btn-ghost" href="#contact">Let’s talk</a>
+              <a class="btn btn-link" href="#" id="resumeLink">Download resume</a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Remote / US</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Focus</span>
+                <span class="meta-value">Full-stack • Systems • DX</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Now</span>
+                <span class="meta-value">Open to roles</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Highlights">
+            <div class="card">
+              <div class="card-top">
+                <div>
+                  <p class="card-title">Highlights</p>
+                  <p class="card-subtitle">A quick snapshot</p>
+                </div>
+                <div class="chip">Available</div>
+              </div>
+
+              <ul class="list">
+                <li>
+                  <span class="dot" aria-hidden="true"></span>
+                  Built and scaled APIs serving 1M+ requests/day
+                </li>
+                <li>
+                  <span class="dot" aria-hidden="true"></span>
+                  Reduced p95 latency from 420ms → 120ms
+                </li>
+                <li>
+                  <span class="dot" aria-hidden="true"></span>
+                  Led cross-functional delivery with strong product instincts
+                </li>
+              </ul>
+
+              <div class="card-actions">
+                <a class="btn btn-small" href="#contact">Contact</a>
+                <a class="btn btn-small btn-ghost" href="#projects">Case studies</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero-bg" aria-hidden="true">
+          <div class="glow g1"></div>
+          <div class="glow g2"></div>
+          <div class="gridlines"></div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>About</h2>
+            <p>
+              I love turning ambiguity into shipped, well-tested software. My sweet spot is building
+              high-signal user experiences backed by robust services.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="panel">
+              <h3>What I value</h3>
+              <ul class="bullets">
+                <li><strong>Craft</strong>: readable code, thoughtful UX, and clean APIs.</li>
+                <li><strong>Velocity</strong>: small batches, strong feedback loops, pragmatic choices.</li>
+                <li><strong>Reliability</strong>: observability, security, and performance built-in.</li>
+              </ul>
+            </div>
+
+            <div class="panel">
+              <h3>What I do</h3>
+              <p>
+                Full-stack development (TypeScript/Node, Python, Go), front-end performance,
+                cloud-native services, CI/CD, and systems debugging.
+              </p>
+              <div class="about-links">
+                <a class="link" href="#" id="githubLink">GitHub</a>
+                <a class="link" href="#" id="linkedinLink">LinkedIn</a>
+                <a class="link" href="#" id="emailLink">Email</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Skills</h2>
+            <p>Tools and practices I use to ship production-quality software.</p>
+          </div>
+
+          <div class="skills-grid" id="skillsGrid" aria-label="Skills"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Projects</h2>
+            <p>
+              A few representative builds. Each project card includes impact, stack, and links.
+            </p>
+          </div>
+
+          <div class="toolbar" aria-label="Project filters">
+            <button class="pill is-active" type="button" data-filter="all">All</button>
+            <button class="pill" type="button" data-filter="fullstack">Full-stack</button>
+            <button class="pill" type="button" data-filter="systems">Systems</button>
+            <button class="pill" type="button" data-filter="frontend">Front-end</button>
+            <button class="pill" type="button" data-filter="tooling">Tooling</button>
+          </div>
+
+          <div class="cards" id="projectsGrid" aria-label="Project list"></div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Experience</h2>
+            <p>
+              A concise timeline. Replace with your real roles, or expand into a dedicated page.
+            </p>
+          </div>
+
+          <ol class="timeline" id="experienceList" aria-label="Experience timeline"></ol>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Contact</h2>
+            <p>
+              Want to build something together? Send a note and I’ll get back within 1–2 business
+              days.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <form class="form" id="contactForm" autocomplete="on">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@company.com"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="What are you building?"
+                  required
+                ></textarea>
+              </div>
+
+              <button class="btn" type="submit">Send message</button>
+              <p class="fineprint" id="formHint">
+                This demo opens your email client (no backend needed).
+              </p>
+            </form>
+
+            <aside class="panel contact-panel">
+              <h3>Prefer links?</h3>
+              <div class="contact-links">
+                <a class="contact-link" href="#" id="contactEmail">Email</a>
+                <a class="contact-link" href="#" id="contactGithub">GitHub</a>
+                <a class="contact-link" href="#" id="contactLinkedin">LinkedIn</a>
+              </div>
+
+              <div class="divider" role="separator" aria-label="Divider"></div>
+
+              <p class="mini">
+                Tip: edit the data in <code>script.js</code> to personalize your name, roles,
+                projects, and links.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p class="mini">© <span id="year"></span> Alex Morgan. Built with vanilla HTML/CSS/JS.</p>
+        <a class="mini link" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
